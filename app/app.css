@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+/* stylelint-disable-next-line at-rule-no-unknown */
+@theme {
+  --color-light: #f5f5f5;
+  --color-dark: #1c1d21;
+  --color-primary: #142943;
+  --color-secondary: #5c7da7;
+  --color-tertiary: #d7cfc5;
+  --color-info: #23558b;
+  --color-accent1: #fbb552;
+  --color-accent1-subtle: #fdd8a1;
+  --color-accent2: #b7d3df;
+  --color-accent3: #bcc1ce;
+  --color-success: #20671d;
+  --color-warning: #ebd119;
+  --color-danger: #fe1712;
+}
+
+html,
+body {
+  background-color: var(--color-light);
+  
+
+  @media (prefers-color-scheme: dark) {
+    color-scheme: dark;
+  }
+}
+
+.dark html,
+.dark body {
+  background-color: var(--color-dark);
+}
+
+/* Dark theme using Tailwind's dark mode */
+.dark {
+  --color-light: #d4d1d1;         /* --bs-bg-light-dark */
+  --color-dark: #3d4151;          /* --bs-bg-dark-dark */
+  --color-primary: #08111c;       /* --bs-bg-primary-dark */
+  --color-secondary: #111318;     /* --bs-bg-secondary-dark */
+  --color-tertiary: #c2b6a7;      /* --bs-bg-tertiary-dark */
+  --color-info: #23558b;          /* Info color stays the same */
+  --color-accent1: #975a03;       /* --bs-bg-accent1-dark */
+  --color-accent1-subtle: #fcca84; /* --bs-bg-accent1-subtle-dark */
+  --color-accent2: #b7d3df;       /* Accent2 color stays the same */
+  --color-accent3: #303542;       /* --bs-bg-accent3-dark */
+  --color-success: #20671d;       /* Success color stays the same */
+  --color-warning: #ebd119;       /* Warning color stays the same */
+  --color-danger: #fe1712;        /* Danger color stays the same */
+}
+
+/* Footer always uses dark theme colors */
+.bg-secondary-dark {
+  background-color: #111318; /* Dark theme secondary color */
+}
